@@ -5,7 +5,14 @@
 <img align="center" alt="Coding" width="999" src="https://github.com/victor0089/victor0089/blob/main/2.jpg">
 <h3><code>Software engineering</code></h3>
 
-<p>I'm a software engineer With a strong interest in technology and a passion for problem-solving, I have always been drawn to this field.
+<p>
+ Victor A. Israel
+
+Software Engineering | Artificial Intelligence | Operational Excellence
+
+I am a software engineering professional and Computer Science student passionate about developing intelligent, secure, and practical technology solutions.
+
+My background combines software development, operations leadership, quality improvement, training, and data-driven problem-solving. I am particularly interested in applying artificial intelligence and automation to real-world business and community challenges.
  <br>
 # <b>`Let's Connect`</b><img src="https://github.com/victor0089/victor0089/raw/main/assets/mdImages/handshake.gif" width ="70">
 <p > 
